@@ -4,10 +4,10 @@ This Wiki Page acts as a hub where all documentation within this GitHub repo can
 ### Dobot Node-RED for CR5
 
 ### Video Documentation for Dobot Node-RED CR5
-Part 1
+Part 1:
 https://youtu.be/nr1G-7w5hfA
 
-Part 2
+Part 2:
 https://youtu.be/9sca3ibS7go
 
 
