@@ -1,7 +1,6 @@
 # Welcome to the Collaborative-Robotics-Interface-CRI- wiki!
 This Wiki Page acts as a hub where all documentation within this GitHub repo can be found. At the bottom of this wiki is a list of improvements/ optimizations and issues to be fixed, it will be updated as the issues get resolved.
 
-### Dobot Node-RED for CR5
 
 ### Video Documentation for Dobot Node-RED CR5
 Part 1:
