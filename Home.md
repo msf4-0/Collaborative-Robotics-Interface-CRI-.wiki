@@ -10,6 +10,8 @@ https://youtu.be/nr1G-7w5hfA
 Part 2:
 https://youtu.be/9sca3ibS7go
 
+### PDF Documentation for Dobot Node-RED CR5
+[Node-Red CR5 Documentation.pdf](https://github.com/msf4-0/Collaborative-Robotics-Interface-CRI-/files/8189600/Node-Red.CR5.Documentation.pdf)
 
 ### Dobot Blockly Python Web App for CR5
 [Documentation for Blockly Web App.docx](https://github.com/msf4-0/Collaborative-Robotics-Interface-CRI-/files/8122413/Documentation.for.Blockly.Web.App.docx)
